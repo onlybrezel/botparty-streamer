@@ -8,6 +8,6 @@
     "start": "node server.js"
   },
   "dependencies": {
-    "livekit-server-sdk": "^2.13.0"
+    "livekit-server-sdk": "^2.20.2"
   }
 }
