@@ -5,7 +5,7 @@ go 1.26.12
 require (
 	github.com/livekit/protocol v1.56.0
 	github.com/livekit/server-sdk-go/v2 v2.20.1
-	github.com/pion/webrtc/v4 v4.2.29
+	github.com/pion/webrtc/v4 v4.2.30
 )
 
 require (
