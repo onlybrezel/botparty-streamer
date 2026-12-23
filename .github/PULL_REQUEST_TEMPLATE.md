@@ -3,9 +3,8 @@
 
 ## How it was tested
 
-- [ ] `go test ./...`
-- [ ] `go vet ./...`
-- [ ] `go build ./...`
+- [ ] `scripts/check.sh`
+- [ ] `scripts/check.sh --full` for dependency, publishing or token changes
 
 ## Checklist
 

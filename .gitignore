@@ -85,3 +85,6 @@ audits/
 [Ss][Ee][Cc][Uu][Rr][Ii][Tt][Yy]-[Rr][Ee][Vv][Ii][Ee][Ww]*
 security-audit*
 security_audit*
+
+# Installed by the token backend example
+node_modules/

@@ -196,11 +196,12 @@ The supplied units run as the `botparty` user. Create that system account and gi
 ## Development
 
 ```bash
-gofmt -w cmd/botparty-streamer
-go vet ./...
+gofmt -w cmd test
 go test ./...
-go build ./...
+scripts/check.sh
 ```
+
+`scripts/check.sh` runs formatting, vet, tests, `govulncheck`, the token backend checks and all seven platform builds. With `--full` it also runs the tests as ARMv7 and ARM64 binaries and streams H.264 through a local LiveKit server. See [CONTRIBUTING.md](CONTRIBUTING.md#checks) for the required tools.
 
 Source code lives under `cmd/botparty-streamer`. Deployment files, examples and operator scripts stay separate from the application package.
 
