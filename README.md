@@ -1,5 +1,8 @@
 # botparty-streamer
 
+> **No longer needed.** Since version 0.3 the [robot client](https://github.com/onlybrezel/botparty-client) sends its video directly.
+> To connect a robot, install only the robot client. This repository is kept for older installations and gets no updates.
+
 [![CI](https://github.com/onlybrezel/botparty-streamer/actions/workflows/ci.yml/badge.svg)](https://github.com/onlybrezel/botparty-streamer/actions/workflows/ci.yml)
 [![CodeQL](https://github.com/onlybrezel/botparty-streamer/actions/workflows/codeql.yml/badge.svg)](https://github.com/onlybrezel/botparty-streamer/actions/workflows/codeql.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
