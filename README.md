@@ -1,7 +1,10 @@
 # botparty-streamer
 
-[![CI](https://github.com/onlybrezel/botparty-streamer/actions/workflows/ci.yml/badge.svg)](https://github.com/onlybrezel/botparty-streamer/actions/workflows/ci.yml)
-[![CodeQL](https://github.com/onlybrezel/botparty-streamer/actions/workflows/codeql.yml/badge.svg)](https://github.com/onlybrezel/botparty-streamer/actions/workflows/codeql.yml)
+> [!IMPORTANT]
+> **This project has been fully replaced by the [BotParty robot client](https://github.com/onlybrezel/botparty-client).**
+> Since version 0.3 the client sends camera video straight to the server, with less delay and without a separate streamer.
+> To connect a robot, install only the client. This repository is archived and gets no more updates.
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 botparty-streamer publishes an H.264 Annex-B stream from ffmpeg to a LiveKit room. It runs as a regular LiveKit participant and keeps capture and encoding outside the process.
